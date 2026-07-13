@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المرجع الشامل لـ Git & GitHub | دليل المطور المحترف</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="progress-bar" class="progress-bar"></div>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <svg viewBox="0 0 24 24" width="28" height="28" class="logo-svg">
+                    <path
+                        d="M2.6 10.5l8.9-8.9c.8-.8 2.1-.8 2.9 0l8.9 8.9c.8.8.8 2.1 0 2.9l-8.9 8.9c-.8.8-2.1.8-2.9 0l-8.9-8.9c-.8-.8-.8-2.1 0-2.9z"
+                        fill="none" stroke="currentColor" stroke-width="2" />
+                    <circle cx="12" cy="12" r="2.5" fill="currentColor" />
+                    <circle cx="12" cy="6" r="1.5" fill="currentColor" />
+                    <circle cx="6" cy="12" r="1.5" fill="currentColor" />
+                    <path d="M12 7.5v2M7.5 12h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+                <span>مسار Git & GitHub</span>
+            </div>
+
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#hero" class="nav-link">الرئيسية</a></li>
+                    <li><a href="#commands" class="nav-link">الأوامر</a></li>
+                    <li><a href="#daily" class="nav-link">المرجع السريع</a></li>
+                    <li><a href="#scenario" class="nav-link">السيناريو العملي</a></li>
+                    <li><a href="#errors" class="nav-link">أخطاء شائعة</a></li>
+                    <li><a href="#faq" class="nav-link">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+
+            <button id="theme-toggle" class="theme-toggle" aria-label="تبديل المظهر">
+                <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                    stroke-width="2" style="display: none;">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <div class="app-layout">
+
+        <aside class="sidebar-navigation">
+            <div class="sidebar-sticky">
+                <h3 class="sidebar-title">فهرس الدليل</h3>
+                <ul class="toc-list" id="toc-list">
+                    <li><a href="#hero" class="toc-link active">مقدمة المنصة</a></li>
+                    <li><a href="#commands" class="toc-link">مكتبة أوامر Git</a></li>
+                    <li><a href="#daily" class="toc-link">الأوامر اليومية السريعة</a></li>
+                    <li><a href="#scenario" class="toc-link">السيناريو التطبيقي المتكامل</a></li>
+                    <li><a href="#errors" class="toc-link">حلول المشاكل والأخطاء</a></li>
+                    <li><a href="#faq" class="toc-link">الأسئلة الأكثر شيوعاً</a></li>
+                </ul>
+
+                <div class="shortcut-legend">
+                    <h4>أزرار التحكم السريع</h4>
+                    <div class="shortcut-item">
+                        <span class="key">/</span>
+                        <span class="label">للتركيز على البحث</span>
+                    </div>
+                    <div class="shortcut-item">
+                        <span class="key">Esc</span>
+                        <span class="label">إعادة ضبط الفلاتر</span>
+                    </div>
+                    <div class="shortcut-item">
+                        <span class="key">D</span>
+                        <span class="label">تبديل المظهر العام</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <section id="hero" class="hero-section section-target">
+                <div class="hero-content">
+                    <span class="badge-hero">دليل تفاعلي متقدم</span>
+                    <h1>أتقن بيئة Git و منصة GitHub من الصفر وحتى الاحتراف</h1>
+                    <p>مرجع عربي متكامل ومصمم بأسلوب عصري مرن لتعلم أكثر أدوات التحكم بالإصدارات طلباً حول العالم،
+                        مدعوماً بآليات بحث سريعة وسيناريوهات عمل حقيقية.</p>
+                    <div class="hero-actions">
+                        <a href="#commands" class="btn btn-primary">استعراض مكتبة الأوامر</a>
+                        <a href="#scenario" class="btn btn-secondary">تشغيل السيناريو العملي</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="glowing-sphere-1"></div>
+                    <div class="glowing-sphere-2"></div>
+                </div>
+            </section>
+
+            <section id="commands" class="commands-section section-target">
+                <div class="section-header">
+                    <h2>مكتبة أوامر Git و GitHub الشاملة</h2>
+                    <p>تصفح وابحث عن الأوامر بدقة فائقة مع إمكانية التصفية المتقدمة حسب الفئة والصعوبة.</p>
+                </div>
+
+                <div class="search-filter-wrapper">
+                    <div class="search-container">
+                        <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input type="text" id="command-search"
+                            placeholder="ابحث عن أمر معين (مثال: git init, branch)..." aria-label="البحث في الأوامر">
+                        <div id="counter-badge" class="counter-badge">جاري جلب البيانات...</div>
+                    </div>
+
+                    <div class="filters-container">
+                        <div class="filter-group">
+                            <button class="filter-btn active" data-filter="all">الكل</button>
+                            <button class="filter-btn" data-filter="beginner">مبتدئ</button>
+                            <button class="filter-btn" data-filter="intermediate">متوسط</button>
+                            <button class="filter-btn" data-filter="advanced">متقدم</button>
+                            <button class="filter-btn" data-filter="git">Git</button>
+                            <button class="filter-btn" data-filter="github">GitHub</button>
+                            <button class="filter-btn" data-filter="branch">Branch</button>
+                            <button class="filter-btn" data-filter="remote">Remote</button>
+                            <button class="filter-btn" data-filter="merge">Merge</button>
+                        </div>
+                        <button id="toggle-all-cards" class="action-link-btn">توسيع كافة البطاقات</button>
+                    </div>
+                </div>
+
+                <div id="commands-grid" class="commands-grid">
+                </div>
+            </section>
+
+            <section id="daily" class="daily-section section-target">
+                <div class="section-header">
+                    <h2>أكثر الأوامر استخداماً في روتين العمل اليومي</h2>
+                    <p>بطاقات مرجعية فورية سريعة الوصول لإنقاذ وقتك أثناء البرمجة اليومية.</p>
+                </div>
+
+                <div class="daily-grid">
+                    <div class="daily-card" onclick="copyDirectText('git status')">
+                        <div class="daily-tag">فحص التغييرات</div>
+                        <code>git status</code>
+                        <p>معرفة حالة المستودع والملفات الحالية في منطقة العمل.</p>
+                        <span class="click-to-copy">اضغط للنسخ السريع</span>
+                    </div>
+                    <div class="daily-card" onclick="copyDirectText('git add .')">
+                        <div class="daily-tag">تجهيز الكل</div>
+                        <code>git add .</code>
+                        <p>إرسال كافة الملفات الجديدة والمعدلة إلى منطقة التحضير المؤقتة.</p>
+                        <span class="click-to-copy">اضغط للنسخ السريع</span>
+                    </div>
+                    <div class="daily-card" onclick="copyDirectText('git commit -m &quot;update work&quot;')">
+                        <div class="daily-tag">حفظ لقطة</div>
+                        <code>git commit -m "..."</code>
+                        <p>تسجيل التعديلات المحفوظة وتأكيدها محلياً برسالة توضيحية مميزة.</p>
+                        <span class="click-to-copy">اضغط للنسخ السريع</span>
+                    </div>
+                    <div class="daily-card" onclick="copyDirectText('git push')">
+                        <div class="daily-tag">الرفع الخارجي</div>
+                        <code>git push</code>
+                        <p>مزامنة الـ commits المحلية ورفعها للمستودع الخارجي على GitHub.</p>
+                        <span class="click-to-copy">اضغط للنسخ السريع</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="scenario" class="scenario-section section-target">
+                <div class="section-header">
+                    <h2>سيناريو تطبيقي تفاعلي: من حاسوبك المحلي إلى GitHub</h2>
+                    <p>اتبع هذه الخطوات التفاعلية الستة لبناء مستودعك، تهيئته، والتحكم بإصداراته حتى رفعه بالكامل
+                        ومشاركته مع فريق العمل.</p>
+                </div>
+
+                <div class="scenario-container">
+                    <div class="scenario-steps-nav" id="scenario-nav">
+                        <button class="step-nav-btn active" data-step="1">1. التأسيس</button>
+                        <button class="step-nav-btn" data-step="2">2. التجهيز</button>
+                        <button class="step-nav-btn" data-step="3">3. الحفظ المحلي</button>
+                        <button class="step-nav-btn" data-step="4">4. التسمية</button>
+                        <button class="step-nav-btn" data-step="5">5. ربط السحاب</button>
+                        <button class="step-nav-btn" data-step="6">6. الرفع الكلي</button>
+                    </div>
+
+                    <div class="scenario-content-panel">
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="terminal-title">bash - Terminal Simulator</span>
+                        </div>
+
+                        <div class="terminal-body" id="scenario-terminal-body">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="errors" class="errors-section section-target">
+                <div class="section-header">
+                    <h2>كيف تحل أشهر أخطاء ومشاكل Git الذاتية؟</h2>
+                    <p>تحليل علمي وعملي لأكثر المشاكل إزعاجاً ومصاحبة للمطورين مع الكود الفعلي للعلاج.</p>
+                </div>
+
+                <div class="errors-list">
+                    <div class="error-card">
+                        <div class="error-card-header">
+                            <span class="error-badge">خطأ مستجد</span>
+                            <h3>رسالة الخطأ: Author identity unknown</h3>
+                        </div>
+                        <div class="error-body">
+                            <div class="error-info">
+                                <strong>السبب الجوهري:</strong> عدم إعداد الهوية الخاصة بالمطور (الاسم وعنوان البريد
+                                الإلكتروني) محلياً على الحاسوب، مما يمنع Git من تحديد كاتب الشيفرة.
+                            </div>
+                            <div class="error-code-block">
+                                <div class="code-header">
+                                    <span>أوامر الحل المباشر</span>
+                                    <button class="btn-copy-code"
+                                        onclick="copyDirectText('git config --global user.email &quot;your.email@example.com&quot;\ngit config --global user.name &quot;Your Name&quot;')">نسخ
+                                        الحل</button>
+                                </div>
+                                <pre><code>git config --global user.email "your.email@example.com"
+git config --global user.name "Your Name"</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="error-card">
+                        <div class="error-card-header">
+                            <span class="error-badge">خطأ رفع</span>
+                            <h3>رسالة الخطأ: src refspec main does not match any</h3>
+                        </div>
+                        <div class="error-body">
+                            <div class="error-info">
+                                <strong>السبب الجوهري:</strong> محاولة رفع فرع غير موجود محلياً إلى مستودع خارجي. غالباً
+                                ما يرجع ذلك لعدم تهيئة أي commit أول داخل المجلد قبل محاولة استدعاء الـ Push.
+                            </div>
+                            <div class="error-code-block">
+                                <div class="code-header">
+                                    <span>أوامر الحل المباشر</span>
+                                    <button class="btn-copy-code"
+                                        onclick="copyDirectText('git add .\ngit commit -m &quot;initial commit&quot;\ngit branch -M main\ngit push -u origin main')">نسخ
+                                        الحل</button>
+                                </div>
+                                <pre><code>git add .
+git commit -m "initial commit"
+git branch -M main
+git push -u origin main</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="error-card">
+                        <div class="error-card-header">
+                            <span class="error-badge">خطأ مزامنة</span>
+                            <h3>رسالة الخطأ: Updates were rejected because the remote contains work...</h3>
+                        </div>
+                        <div class="error-body">
+                            <div class="error-info">
+                                <strong>السبب الجوهري:</strong> حدوث تعارض بسبب وجود ملفات معدلة على موقع GitHub غير
+                                متواجدة على حاسوبك المحلي (مثل ملف README.md تم إنشاؤه عبر الويب).
+                            </div>
+                            <div class="error-code-block">
+                                <div class="code-header">
+                                    <span>أوامر الحل المباشر</span>
+                                    <button class="btn-copy-code"
+                                        onclick="copyDirectText('git pull origin main --rebase\ngit push origin main')">نسخ
+                                        الحل</button>
+                                </div>
+                                <pre><code>git pull origin main --rebase
+git push origin main</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="faq" class="faq-section section-target">
+                <div class="section-header">
+                    <h2>الأسئلة الشائعة حول بيئة التطوير والتحكم بالإصدارات</h2>
+                    <p>إجابات دقيقة واحترافية تسهل عليك الاستيعاب العام للتقنيات المستخدمة.</p>
+                </div>
+
+                <div class="faq-accordion-container">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>ما هو الفارق الجوهري والواضح بين نظام Git ومنصة GitHub؟</span>
+                            <svg class="faq-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p><strong>Git</strong> هو نظام محلي (برنامج) لتتبع التغييرات في ملفات مشروعك البرمجي وحفظ
+                                تاريخ التعديلات وإدارتها على جهازك الشخصي دون الحاجة لإنترنت. بينما
+                                <strong>GitHub</strong> هي منصة سحابية على الويب تتيح لك رفع مستودعات Git المحلية
+                                لتخزينها على الإنترنت، ومشاركتها مع فريق العمل والمجتمع البرمجي للتطوير المشترك والتعاون
+                                البرمجي السلس.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>كيف أستطيع استثناء وتجاهل الملفات الكبيرة أو الحساسة من تتبع Git؟</span>
+                            <svg class="faq-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>يتم ذلك عبر إنشاء ملف بسيط في الجذر الرئيسي للمشروع وتسميته بالضبط
+                                <code>.gitignore</code>، وتكتب بداخله السطور التي تدل على الملفات والمجلدات المراد
+                                تجاهلها (مثل مجلدات الـ node_modules أو ملفات التهيئة الحساسة كـ .env). بمجرد إدراجها
+                                هناك، سيتجاهلها Git تلقائياً عند إجراء أي عملية إضافة أو تتبع.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>ما هي آلية حدوث "تعارض الدمج" (Merge Conflict) وكيف أتعامل معه بنجاح؟</span>
+                            <svg class="faq-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>يحدث التعارض عندما يتم تعديل نفس السطر في نفس الملف في فرعين مختلفين، ثم تحاول دمج هذين
+                                الفرعين معاً. لا يعرف Git في هذه الحالة أي النسختين هي الأصح، فيتوقف ويضع علامات التعارض
+                                داخل الملف. لحله، سيتعين عليك فتح هذا الملف واختيار النسخة التي ترغب بالحفاظ عليها
+                                يدوياً (أو مزجهما معاً)، ثم عمل <code>git add</code> لتجهيز الملف وحفظ النتيجة بـ
+                                <code>git commit</code>.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer-area">
+                <div class="footer-wrapper">
+                    <p>© 2026 دليل مسار Git & GitHub</p>
+                    <p>SULAIMAN SHO</p>
+                </div>
+            </footer>
+
+        </main>
+    </div>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <button id="floating-back-to-top" class="floating-back-to-top" aria-label="العودة لأعلى الصفحة">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
